@@ -1,0 +1,1 @@
+Build a fresh entry for the Houseplant's One-Line Complaint make.fun bounty: main.py writes one funny line (1-160 chars) to /output/entry.txt, the text a houseplant sends after a week without water. README with linked badges, MIT LICENSE, test locally, commit.
